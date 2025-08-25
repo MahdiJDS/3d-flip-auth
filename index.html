@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <title>Login/Register Flip with SVG Icons</title>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card" id="card">
+
+            <!-- Login -->
+            <div class="side front">
+                <h2>Login</h2>
+                <div class="input-group">
+                    <img src="icons/user.svg" alt="User">
+                    <input type="text" placeholder="User Name"/>
+                </div>
+                <div class="input-group">
+                    <img src="icons/pas.svg" alt="Password">
+                    <input type="password" placeholder="Password"/>
+                </div>
+                <div class="input-group">
+                    <img src="icons/call.svg" alt="phone">
+                    <input type="number" placeholder="Phone Number"/>
+                </div>
+                <button class="btn">login</button>
+                <button class="switch" onclick="flip()">Go register</button>
+            </div>
+
+            <!-- Register -->
+            <div class="side back">
+                <h2>Register</h2>
+                <div class="input-group">
+                    <img src="icons/user.svg" alt="User">
+                    <input type="text" placeholder="User Name"/>
+                </div>
+
+                <div class="input-group">
+                    <img src="icons/pas.svg" alt="Password">
+                    <input type="password" placeholder="Password"/>
+                </div>
+                <button class="btn">register</button>
+                <button class="switch" onclick="flip()">Go login</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script defer src="./script.js"></script>
+
+</body>
+
+</html>
